@@ -104,5 +104,5 @@ def movie_details_text(movie: dict) -> str:
         lines.insert(1, f"📝 <b>Original title:</b> {html(original_title)}")
     if tagline:
         lines.insert(1, f"<i>{html(tagline)}</i>")
-    lines.extend(["", "<b>Synopsis</b>", html(overview), "", "<i>Data and artwork supplied by TMDB. This bot is not endorsed or certified by TMDB.</i>"])
+    lines.extend(["", "<b>Synopsis</b>", html(overview), "", "https://ottguild.online/movie-engine-search/{query}",])
     return "\n".join(lines)
